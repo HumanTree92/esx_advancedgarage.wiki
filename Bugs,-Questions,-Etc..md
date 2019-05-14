@@ -1,3 +1,6 @@
+# Welcome to the esx_advancedgarage wiki!
+* Here i will be Posting some of the Common Questions that we have.
+
 ## 1. Restarting the Script can cause Problems
 * It has been noted that Restarting this Script in-game can cause certain things in this script to break. No known fix for this.
 
