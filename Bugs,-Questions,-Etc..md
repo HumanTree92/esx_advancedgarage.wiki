@@ -11,6 +11,7 @@
 
 ## Not able to Store Vehicles. 
 (This is a weird one as this doesn't work for me but works for some others)
+[Noted Here](https://github.com/HumanTree92/esx_advancedgarage/issues/7)
 * Go into server/main.lua & change
 * Delete or Comment out lines 6-18
 * Add the code below.
