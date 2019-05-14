@@ -1,6 +1,9 @@
 ## Restarting the Script can cause Problems
 * It has been noted that Restarting this Script in-game can cause certain things in this script to break. No known fix for this.
 
+## When going into the Circle nothing pops up or its not working correctly
+* Make sure that you load the scripts in the Correct order. This Script should be started after esx_vehicleshop.
+
 ## How to create a vehicle_names.lua
 * [Check this out](https://forum.fivem.net/t/can-someone-clarify-vehicle-names-lua-hash-question-for-me/161968/13)
 * [Search FiveM](https://forum.fivem.net/search?q=vehicle_names.lua)
