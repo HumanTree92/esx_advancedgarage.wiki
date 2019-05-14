@@ -20,3 +20,14 @@ AddEventHandler('onMySQLReady', function()
 	MySQL.Sync.execute("UPDATE owned_vehicles SET stored=true WHERE stored=false", {})
 end)
 ```
+
+## Error ShowHelpNotification
+(Another weird one that works for me but not for some others)
+* [Noted Here](https://github.com/HumanTree92/esx_advancedgarage/issues/3)
+* Some people have problems with ESX.ShowHelpNotification(CurrentActionMsg)
+* You can either Comment out that line or Replace that line with the fix below
+```lua
+                        SetTextComponentFormat('STRING')
+			AddTextComponentString(CurrentActionMsg)
+			DisplayHelpTextFromStringLabel(0, 0, 1, -1)
+```
