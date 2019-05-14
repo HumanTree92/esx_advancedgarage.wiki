@@ -1,7 +1,21 @@
-# How to create a vehicle_names.lua
+## Restarting the Script can cause Problems
+* It has been noted that Restarting this Script in-game can cause certain things in this script to break. No known fix for this.
+
+## How to create a vehicle_names.lua
 * [Check this out](https://forum.fivem.net/t/can-someone-clarify-vehicle-names-lua-hash-question-for-me/161968/13)
 * [Search FiveM](https://forum.fivem.net/search?q=vehicle_names.lua)
 
-# Storing vehicles in Garage but can't pull Vehicles out. (Says i don't Own any Vehicles)
+## Storing vehicles in Garage but can't pull Vehicles out of Garage or Impound. 
+(Says i don't Own any Vehicles)
 * [Take a look at the Vehicle Shop Fix](https://github.com/HumanTree92/esx_advancedgarage/blob/master/vehicleshop_fix.sql)
-* 
+
+## Not able to Store Vehicles. 
+(This is a weird one as this doesn't work for me but works for some others)
+* Go into server/main.lua & change
+* Delete or Comment out lines 6-18
+* Add the code below.
+```lua
+AddEventHandler('onMySQLReady', function()
+	MySQL.Sync.execute("UPDATE owned_vehicles SET stored=true WHERE stored=false", {})
+end)
+```
