@@ -8,6 +8,7 @@
 ### Other
 * Ability to Duplicate Cars - This can't be fixed sadly. The only real way to fix this is to remove the impound &/or removing the ability to pull out vehicles destroyed/missing.
 * Haven't tested with Car Dealer Job - May or may not working with Car Dealer Job.
+* May not work with OneSync. I don't plan on supporting OneSync b/c I'm not paying for it.
 
 ### 1. Restarting the Script can cause Problems
 * It has been noted that Restarting this Script in-game can cause certain things in this script to break. No known fix for this.
