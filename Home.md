@@ -52,3 +52,37 @@ end)
 			AddTextComponentString(CurrentActionMsg)
 			DisplayHelpTextFromStringLabel(0, 0, 1, -1)
 ```
+
+### 8. Vehicles coming out Broken/Damaged
+Until i have the time to fix the issue here is a quick fix.
+* Go to es_extended/client/functions.lua
+* Do the following
+```lua
+	if props.bodyHealth ~= nil then
+		--SetVehicleBodyHealth(vehicle, props.bodyHealth + 0.0)
+	end
+
+	if props.engineHealth ~= nil then
+		--SetVehicleEngineHealth(vehicle, props.engineHealth + 0.0)
+	end
+```
+or you can revert the changes by doing
+```lua
+		health            = GetEntityHealth(vehicle),
+		--bodyHealth        = ESX.Math.Round(GetVehicleBodyHealth(vehicle), 1),
+		--engineHealth      = ESX.Math.Round(GetVehicleEngineHealth(vehicle), 1),
+```
+&
+```lua
+	if props.health ~= nil then
+		SetEntityHealth(vehicle, props.health)
+	end
+
+	--if props.bodyHealth ~= nil then
+		--SetVehicleBodyHealth(vehicle, props.bodyHealth + 0.0)
+	--end
+
+	--if props.engineHealth ~= nil then
+		--SetVehicleEngineHealth(vehicle, props.engineHealth + 0.0)
+	--end
+```
