@@ -29,6 +29,8 @@
 (Says i don't Own any Vehicles)
 * [Noted Here](https://github.com/HumanTree92/esx_advancedgarage/issues/8)
 * [Take a look at the Vehicle Shop Fix](https://github.com/HumanTree92/esx_advancedgarage/blob/master/vehicleshop_fix.sql)
+* Here is my owned_vehicles table if you want to compare.
+  * ![](https://i.imgur.com/OI36nV3.png)
 
 ### 6. Not able to Store Vehicles. 
 (This is a weird one as this doesn't work for me but works for some others)
