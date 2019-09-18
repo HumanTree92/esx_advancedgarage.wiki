@@ -58,7 +58,7 @@ end)
 ### 8. Vehicles coming out Broken/Damaged
 Until i have the time to fix the issue here is a quick fix.
 * Go to es_extended/client/functions.lua
-* Do the following
+* Do the following (Lines 735-741)
 ```lua
 	if props.bodyHealth ~= nil then
 		--SetVehicleBodyHealth(vehicle, props.bodyHealth + 0.0)
@@ -68,7 +68,7 @@ Until i have the time to fix the issue here is a quick fix.
 		--SetVehicleEngineHealth(vehicle, props.engineHealth + 0.0)
 	end
 ```
-or you can revert the changes by doing
+or you can revert the changes by doing (Lines 646-647)
 ```lua
 		health            = GetEntityHealth(vehicle),
 		--bodyHealth        = ESX.Math.Round(GetVehicleBodyHealth(vehicle), 1),
