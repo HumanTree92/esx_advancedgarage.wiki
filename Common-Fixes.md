@@ -42,7 +42,7 @@ end)
 ```
 
 ### 8. Vehicles coming out Broken/Damaged
-Until i have the time to fix the issue here is a quick fix.
+(Should have been fixed in an previous update: [Here](https://github.com/HumanTree92/esx_advancedgarage/commit/6b5a8ce46b7ce7599c00453f1034dc7f9890e971) )
 * Go to es_extended/client/functions.lua
 * Do the following (Lines 735-741)
 ```lua
