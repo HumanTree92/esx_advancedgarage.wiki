@@ -2,11 +2,27 @@
 * It has been noted that Restarting this Script in-game can cause certain things in this script to break. No known fix for this.
 
 ### 2. When going into the Circle nothing pops up or its not working correctly
-* Make sure that you load the scripts in the Correct order. This Script should be started after esx_vehicleshop.
+* Make sure that you load the scripts in the Correct order. This Script should be started after any Vehicle Shop & Property Script.
 
 ### 3. How to create a vehicle_names.lua
-* [Check this out](https://forum.fivem.net/t/can-someone-clarify-vehicle-names-lua-hash-question-for-me/161968/13)
-* [Search FiveM](https://forum.fivem.net/search?q=vehicle_names.lua)
+(There are Multiple ways to set this up but i have it setup like this)
+* Step 1. Create a new file in your Addon Vehicles Folder called `vehicle_names.lua` 
+  * ![](https://i.imgur.com/0jGRSnp.png)
+* Step 2. Add the following code to that `vehicle_names.lua` 
+```lua
+function AddTextEntry(key, value)
+	Citizen.InvokeNative(GetHashKey("ADD_TEXT_ENTRY"), key, value)
+end
+
+Citizen.CreateThread(function()
+	--Example: AddTextEntry('16charger', '2016 Dodge Charger')
+	AddTextEntry('SPAWNNAME', 'VEHICLENAME')
+end)
+```
+* Step 3. Change SPAWNNAME to the Spawn Name of the Vehicle & Change VEHICLENAME to Whatever you want. Use the Example above for help
+* Step 4. In the `fxmanifest.lua` add `client_script 'vehicle_names.lua'`
+* If you have anymore problems please check here
+  * [Search FiveM](https://forum.fivem.net/search?q=vehicle_names.lua)
 
 ### 4. Vehicle Names showing up as NULL
 * Setup the vehicle_names.lua or set Config.UseVehicleNamesLua to false
@@ -14,7 +30,7 @@
 ### 5. Storing vehicles in Garage but can't pull Vehicles out of Garage or Impound. 
 (Says i don't Own any Vehicles)
 * [Noted Here](https://github.com/HumanTree92/esx_advancedgarage/issues/8)
-* [Take a look at the Vehicle Shop Fix](https://github.com/HumanTree92/esx_advancedgarage/blob/master/vehicleshop_fix.sql)
+* [Take a look at the Vehicle Shop Fix](https://github.com/HumanTree92/esx_advancedgarage/blob/master/esx_vehicleshop_fix.sql)
 * Here is my owned_vehicles table if you want to compare.
   * ![](https://i.imgur.com/SK8lgCe.png)
 
