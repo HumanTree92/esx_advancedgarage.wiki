@@ -56,3 +56,23 @@ end)
 			AddTextComponentString(CurrentActionMsg)
 			DisplayHelpTextFromStringLabel(0, 0, 1, -1)
 ```
+
+### 7. Getting this to work with `esx_property`
+* Go to server/main.lua of `esx_property`
+* Do the Following: 
+Under
+```lua
+TriggerClientEvent('esx_property:setPropertyOwned', xPlayer.source, name, true, rented)
+```
+ADD
+```lua
+xPlayer.triggerEvent('esx_advancedgarage:getPropertiesC')
+```
+& Under
+```lua
+xPlayer.triggerEvent('esx_property:setPropertyOwned', name, false)
+```
+ADD
+```lua
+xPlayer.triggerEvent('esx_advancedgarage:getPropertiesC')
+```
